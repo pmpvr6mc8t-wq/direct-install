@@ -11,13 +11,13 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<stringhttps://github.com/pmpvr6mc8t-wq/direct-install/releases/download/V3.0/Delta_2.748.1526_1796719943.ipa/string>
+					<string>https://github.com</string>
 				</dict>
 			</array>
 			<key>metadata</key>
 			<dict>
 				<key>bundle-identifier</key>
-				<string>com.roblox.client</string>
+				<string>com.gloop.deltamobile</string>
 				<key>bundle-version</key>
 				<string>2.748.1526</string>
 				<key>kind</key>
